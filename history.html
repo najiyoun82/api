@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>타로 흐름 보기</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="history">
+<header class="top"><h1>타로 흐름</h1>
+<nav><a href="index.html">오늘</a><a href="history.html" aria-current="page">흐름</a></nav></header>
+<main>
+  <div class="tabs" role="tablist" aria-label="기간 선택">
+    <button role="tab" data-p="1m" aria-selected="true">1개월</button>
+    <button role="tab" data-p="3m" aria-selected="false">3개월</button>
+    <button role="tab" data-p="6m" aria-selected="false">6개월</button>
+    <button role="tab" data-p="1y" aria-selected="false">1년</button>
+  </div>
+  <p id="range-label" class="muted"></p>
+  <p id="empty-msg" class="card-box" hidden>아직 기록이 부족합니다. 홈에서 오늘의 카드를 뽑으면 흐름이 쌓이기 시작해요.</p>
+  <div id="report">
+    <section class="card-box"><h3>기록 일수</h3><p id="days-summary" class="big"></p></section>
+    <section class="card-box"><h3>분류별 비율</h3><div id="cat-bars"></div><h4>슈트별 개수</h4><div id="suit-bars"></div></section>
+    <section class="card-box"><h3>정위치 / 역위치</h3><div id="orient-bars"></div></section>
+    <section class="card-box"><h3>자주 나온 카드 TOP 5</h3><ol id="top-list" class="top-list"></ol></section>
+    <section class="card-box"><h3>날짜별 타임라인</h3>
+      <div id="timeline" class="timeline"></div>
+      <p class="legend"><i class="dot c-major"></i>메이저 <i class="dot c-court"></i>인물 <i class="dot c-minor"></i>마이너 <i class="dot c-none"></i>기록 없음 · 역위치는 ▾ 표시</p>
+      <p id="cell-detail" class="muted" role="status">칸을 누르면 그날의 카드를 볼 수 있어요.</p>
+    </section>
+  </div>
+</main>
+<script src="lib.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
