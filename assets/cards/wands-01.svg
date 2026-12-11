@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" role="img" aria-label="완드 에이스">
+<rect x="4" y="4" width="192" height="312" rx="14" fill="#8a4b2d" stroke="#f0d9b5" stroke-width="3"/>
+<rect x="14" y="14" width="172" height="292" rx="8" fill="none" stroke="#f0d9b5" stroke-opacity=".5"/>
+<text x="100" y="52" text-anchor="middle" font-size="26" font-family="Georgia,serif" fill="#f0d9b5">A</text>
+<g style="color:#f0d9b5" transform="translate(0,20)"><g stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100 215V95"/><path d="M100 120c-26-8-30-30-26-44 22 4 30 22 26 44zM100 150c26-8 30-30 26-44-22 4-30 22-26 44z"/></g></g>
+<text x="100" y="286" text-anchor="middle" font-size="16" font-family="'Malgun Gothic','Noto Sans KR',sans-serif" fill="#f0d9b5">완드 에이스</text>
+</svg>

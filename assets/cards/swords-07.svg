@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" role="img" aria-label="소드 7">
+<rect x="4" y="4" width="192" height="312" rx="14" fill="#4d5663" stroke="#e3e7ec" stroke-width="3"/>
+<rect x="14" y="14" width="172" height="292" rx="8" fill="none" stroke="#e3e7ec" stroke-opacity=".5"/>
+<text x="100" y="52" text-anchor="middle" font-size="26" font-family="Georgia,serif" fill="#e3e7ec">7</text>
+<g style="color:#e3e7ec" transform="translate(0,20)"><g stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M100 70v120"/><path d="M82 70l18-22 18 22z"/><path d="M72 190h56M100 190v24"/></g></g>
+<text x="100" y="286" text-anchor="middle" font-size="16" font-family="'Malgun Gothic','Noto Sans KR',sans-serif" fill="#e3e7ec">소드 7</text>
+</svg>

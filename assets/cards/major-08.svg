@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" role="img" aria-label="힘">
+<rect x="4" y="4" width="192" height="312" rx="14" fill="#3b3558" stroke="#d8c9a3" stroke-width="3"/>
+<rect x="14" y="14" width="172" height="292" rx="8" fill="none" stroke="#d8c9a3" stroke-opacity=".5"/>
+<text x="100" y="52" text-anchor="middle" font-size="26" font-family="Georgia,serif" fill="#d8c9a3">VIII</text>
+<g style="color:#d8c9a3" transform="translate(0,20)"><g fill="none" stroke="#d8c9a3" stroke-width="3"><circle cx="100" cy="150" r="34"/><path d="M100 96v108M46 150h108M62 112l76 76M138 112l-76 76" stroke-width="2"/></g></g>
+<text x="100" y="286" text-anchor="middle" font-size="16" font-family="'Malgun Gothic','Noto Sans KR',sans-serif" fill="#d8c9a3">힘</text>
+</svg>

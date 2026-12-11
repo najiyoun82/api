@@ -1,0 +1,11 @@
+{
+  "name": "daily-tarot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:deck": "node scripts/build-deck.js",
+    "verify:deck": "node scripts/verify-deck.js",
+    "test": "node --test tests/",
+    "start": "npx --yes serve -l 8080 ."
+  }
+}

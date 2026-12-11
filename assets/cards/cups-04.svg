@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" role="img" aria-label="컵 4">
+<rect x="4" y="4" width="192" height="312" rx="14" fill="#2f5f73" stroke="#d7ecf0" stroke-width="3"/>
+<rect x="14" y="14" width="172" height="292" rx="8" fill="none" stroke="#d7ecf0" stroke-opacity=".5"/>
+<text x="100" y="52" text-anchor="middle" font-size="26" font-family="Georgia,serif" fill="#d7ecf0">4</text>
+<g style="color:#d7ecf0" transform="translate(0,20)"><g stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M64 100h72c0 36-16 58-36 58s-36-22-36-58z"/><path d="M100 158v40M76 200h48"/></g></g>
+<text x="100" y="286" text-anchor="middle" font-size="16" font-family="'Malgun Gothic','Noto Sans KR',sans-serif" fill="#d7ecf0">컵 4</text>
+</svg>

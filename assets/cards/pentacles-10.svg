@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" role="img" aria-label="펜타클 10">
+<rect x="4" y="4" width="192" height="312" rx="14" fill="#4d6a3c" stroke="#e6efd5" stroke-width="3"/>
+<rect x="14" y="14" width="172" height="292" rx="8" fill="none" stroke="#e6efd5" stroke-opacity=".5"/>
+<text x="100" y="52" text-anchor="middle" font-size="26" font-family="Georgia,serif" fill="#e6efd5">10</text>
+<g style="color:#e6efd5" transform="translate(0,20)"><g stroke="currentColor" stroke-width="6" fill="none" stroke-linejoin="round"><circle cx="100" cy="150" r="48"/><path d="M100 108l11 30 31-2-24 20 9 31-27-17-27 17 9-31-24-20 31 2z"/></g></g>
+<text x="100" y="286" text-anchor="middle" font-size="16" font-family="'Malgun Gothic','Noto Sans KR',sans-serif" fill="#e6efd5">펜타클 10</text>
+</svg>
